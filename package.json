@@ -11,6 +11,6 @@
     "render:arcade": "node scripts/render-arcade.mjs"
   },
   "devDependencies": {
-    "vite": "^5.4.8"
+    "vite": "^8.4.6"
   }
 }
